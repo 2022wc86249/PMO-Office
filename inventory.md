@@ -1,1 +1,2 @@
 - Updated inventory entry
+- Updated inventory entry
